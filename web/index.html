@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>El Cenizo</title>
+<meta name="claude:search" content="Página de enlaces de El Cenizo, un cuervo con paraguas que explica finanzas. Incluye una guía con calculadora para crear un colchón de emergencia y reúne comprobaciones antes de invertir, plataformas para comparar y las fuentes de cada vídeo, con aviso de si hay comisión. Tipo enlace en la bio, ilustrada con una ciudad lluviosa.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Lilita+One&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:light;background:#f4b52e;color:#1b2230;font:17px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Lilita One",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+a{color:inherit}a:focus-visible{outline:4px solid #d8412f;outline-offset:3px}
+.w{max-width:620px;margin:auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:#40587f}header img{display:block;width:100%;height:min(52vh,460px);object-fit:cover;object-position:50% 45%;border-bottom:6px solid #1b2230}
+.t{padding-top:22px;padding-bottom:26px}.t h1{font-size:48px}.t p{margin:8px 0 0;font-size:19px;max-width:30em}
+</style>
+<header><img src="hero.jpg" alt="El Cenizo, un cuervo con corbata, tapa con un paraguas rojo dos huevos en un nido, bajo la lluvia y junto a un banco"></header>
+<div class="w t"><h1>El Cenizo</h1><p>Tu dinero, explicado por un pájaro que siempre espera lo peor. No me quiero mojar los huevos, y tú tampoco deberías.</p></div>
+<style>
+section{padding:30px 0}.d{background:#1f2940;color:#fbf4e2}.p{background:#fbf4e2}
+h2{font-size:32px;margin-bottom:6px}h2+p{margin:0 0 18px}
+.l{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.l a{display:block;padding:16px 18px;border:4px solid #1b2230;border-radius:18px;background:#fff;color:#1b2230;text-decoration:none}
+.l a:hover{background:#ffe9b0}.l h3{font-size:23px}.l p{margin:4px 0 0}.l small{display:block;margin-top:8px;font-size:14px;font-weight:700;color:#2d6b46}
+.n{margin:0;padding-left:1.2em}.n li{margin:8px 0}
+</style>
+<style>
+.g{background:#fbf4e2}.g ol{margin:0 0 22px;padding-left:1.3em}.g ol li{margin:10px 0}
+.k{padding:18px;border:4px solid #1b2230;border-radius:18px;background:#fff}.k h3{font-size:23px;margin-bottom:12px}
+.k label{display:block;margin:0 0 12px;font-weight:700}.k input,.k select{display:block;width:100%;margin-top:4px;padding:11px 12px;font:inherit;color:#1b2230;background:#fff;border:3px solid #1b2230;border-radius:10px}
+.k output{display:block;padding:14px;border-radius:10px;background:#1f2940;color:#fbf4e2;font-size:19px}.k output b{font-size:26px;color:#f4b52e}
+.g .f{margin:16px 0 0;font-size:15px}
+</style>
+<section class="g" id="colchon"><div class="w"><h2>Guía: tu colchón en 5 pasos</h2><p>El dinero para cuando se rompe la lavadora, el coche o el contrato.</p>
+<ol>
+<li><b>Suma lo que no puedes dejar de pagar.</b> Casa, luz, comida, transporte, seguros y cuotas. Las cenas fuera no cuentan.</li>
+<li><b>Multiplica por entre 3 y 6 meses.</b> Es la referencia de Finanzas para Todos. Si eres autónomo, tienes hijos o tu trabajo es inestable, mejor la parte alta.</li>
+<li><b>Ponlo donde puedas sacarlo ya y no baje.</b> Una cuenta aparte, sin permanencia. La garantía de depósitos cubre hasta 100.000 € por titular y banco.</li>
+<li><b>Automatízalo.</b> Una transferencia el día que cobras. Lo que no ves, no te lo gastas.</li>
+<li><b>Escribe para qué sí y para qué no.</b> Avería o paro, sí. Vuelo barato, no. Si lo usas, vuelve a llenarlo.</li>
+</ol>
+<div class="k"><h3>¿Cuánto te hace falta?</h3>
+<label>Gastos imprescindibles al mes (€)<input id="c1" type="number" inputmode="decimal" min="0" value="1100"></label>
+<label>Meses que quieres cubrir<select id="c2"><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+<label>Lo que ya tienes apartado (€)<input id="c3" type="number" inputmode="decimal" min="0" value="500"></label>
+<label>Lo que puedes apartar al mes (€)<input id="c4" type="number" inputmode="decimal" min="0" value="150"></label>
+<output id="c5" aria-live="polite"></output></div>
+<p class="f"><b>Pero ojo:</b> si pagas intereses altos, como los de una tarjeta, quizá te convenga un colchón pequeño y quitarte antes esa deuda. Los números que escribas no salen de tu móvil. Fuentes: Finanzas para Todos y Banco de España, consultadas el 30 de diciembre de 2026.</p>
+</div></section>
+<script>
+(function(){var $=function(i){return document.getElementById(i)},v=function(i){var n=parseFloat($(i).value);return n>0?n:0},e=function(n){return Math.ceil(n).toLocaleString('es-ES',{useGrouping:'always'})+' €'};
+function r(){var g=v('c1'),o=g*+$('c2').value,f=Math.max(0,o-v('c3')),a=v('c4'),t;
+if(!g){$('c5').textContent='Escribe tus gastos para ver el resultado.';return}
+if(!f)t='Ya lo tienes. A cuidarlo.';else if(!a)t='Te faltan '+e(f)+'. Pon cuánto puedes apartar y te digo en cuánto tiempo llegas.';
+else{var m=Math.ceil(f/a),y=Math.floor(m/12),s=m%12,p=[];if(y)p.push(y+(y>1?' años':' año'));if(s)p.push(s+(s>1?' meses':' mes'));t='Te faltan '+e(f)+'. A ese ritmo, llegas en '+p.join(' y ')+'.'}
+$('c5').innerHTML='Tu colchón: <b>'+e(o)+'</b><br>'+t}
+['c1','c2','c3','c4'].forEach(function(i){$(i).addEventListener('input',r)});r()})();
+</script>
+<section class="d"><div class="w"><h2>Antes de meter un euro</h2><p>Dos minutos que te pueden ahorrar un disgusto.</p>
+<ul class="l">
+<li><a href="https://www.cnmv.es"><h3>¿Está autorizada?</h3><p>Busca la empresa en la web de la CNMV antes de enviarle dinero. Si no aparece, mal asunto.</p></a></li>
+<li><a href="https://www.cnmv.es/DocPortal/Publicaciones/Infografias/DelLikeALaInversion.pdf"><h3>No te fíes ni de mí</h3><p>Consejos de la CNMV para seguir a gente como yo sin hacer tonterías.</p></a></li>
+</ul></div></section>
+<section class="p"><div class="w"><h2>Plataformas para comparar</h2><p>No son recomendaciones de compra. Mira costes, riesgos y si encaja contigo.</p>
+<ul class="l">
+<li><a href="https://myinvestor.es"><h3>MyInvestor</h3><p>Banco español con fondos indexados que eliges tú.</p><small>Sin comisión para El Cenizo</small></a></li>
+<li><a href="https://indexacapital.com"><h3>Indexa Capital</h3><p>Carteras indexadas gestionadas. Supervisada por la CNMV.</p><small>Sin comisión para El Cenizo</small></a></li>
+<li><a href="https://oro.bullionvault.es"><h3>BullionVault</h3><p>Oro físico guardado en cámaras. El precio del oro también baja, y mucho.</p><small>Sin comisión para El Cenizo</small></a></li>
+</ul></div></section>
+<section><div class="w"><h2>De dónde salen los datos</h2><p><b>Vídeo: 10.000 € parados en el banco</b></p>
+<ul class="n">
+<li>Interés medio de las cuentas a la vista, 0,16 %: Banco de España, dato de julio de 2026.</li>
+<li>Subida de precios, 4,1 %: INE, dato adelantado de noviembre de 2026. El definitivo quedó en el 4,0 %: serían 400 € y no 410 €.</li>
+<li>Bolsa de EE. UU., 6,6 % al año de media descontada la inflación, de 1900 a 2025: <a href="https://www.ubs.com/global/en/media/display-page-ndp/en-20260303-global-investment-returns-yearbook-2026.html">UBS Yearbook 2026</a>.</li>
+</ul></div></section>
+<style>footer{background:#1f2940;color:#dfe5f0;padding:28px 0 40px;font-size:15px}footer p{margin:0 0 12px}</style>
+<footer><div class="w"><p><b>Aviso.</b> Esto es divulgación, no asesoramiento financiero. Toda inversión puede perder valor, y lo que pasó antes no garantiza lo que viene.</p><p>Cada enlace dice si El Cenizo cobra comisión. Hoy, ninguno. Los vídeos y el personaje se hacen con ayuda de inteligencia artificial.</p></div></footer>
+</body></html>
