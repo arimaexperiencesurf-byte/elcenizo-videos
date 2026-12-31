@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><title>El Cenizo</title>
-<meta name="claude:search" content="Página de enlaces de El Cenizo, un cuervo con paraguas que explica finanzas. Incluye una guía con calculadora para crear un colchón de emergencia y reúne comprobaciones antes de invertir, plataformas para comparar y las fuentes de cada vídeo, con aviso de si hay comisión. Tipo enlace en la bio, ilustrada con una ciudad lluviosa.">
+<html lang="es"><head><meta charset="utf-8"><title>El Cenizo: enlaces</title>
+<meta name="claude:search" content="Página de enlaces de El Cenizo, un cuervo con paraguas que explica finanzas. Incluye dos guías con calculadora, una para crear un colchón de emergencia y otra para repartir el sueldo el día que se cobra, y reúne comprobaciones antes de invertir, plataformas para comparar y las fuentes de cada vídeo, con aviso de si hay comisión. Tipo enlace en la bio, ilustrada con una ciudad lluviosa.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Lilita+One&display=swap">
 <style>
@@ -14,9 +14,11 @@ a{color:inherit}a:focus-visible{outline:4px solid #d8412f;outline-offset:3px}
 <style>
 header{background:#40587f}header img{display:block;width:100%;height:min(52vh,460px);object-fit:cover;object-position:50% 45%;border-bottom:6px solid #1b2230}
 .t{padding-top:22px;padding-bottom:26px}.t h1{font-size:48px}.t p{margin:8px 0 0;font-size:19px;max-width:30em}
+.t nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px}.t nav b{flex-basis:100%}.t nav a{padding:10px 16px;border:3px solid #1b2230;border-radius:14px;background:#fff;font-weight:700;text-decoration:none}.t nav a:hover{background:#ffe9b0}
 </style>
 <header><img src="hero.jpg" alt="El Cenizo, un cuervo con corbata, tapa con un paraguas rojo dos huevos en un nido, bajo la lluvia y junto a un banco"></header>
-<div class="w t"><h1>El Cenizo</h1><p>Tu dinero, explicado por un pájaro que siempre espera lo peor. No me quiero mojar los huevos, y tú tampoco deberías.</p></div>
+<div class="w t"><h1>El Cenizo</h1><p>Tu dinero, explicado por un pájaro que siempre espera lo peor. No me quiero mojar los huevos, y tú tampoco deberías.</p>
+<nav aria-label="Guías gratis"><b>Guías gratis:</b> <a href="#colchon">Tu colchón</a> <a href="#sueldo">Reparte tu sueldo</a></nav></div>
 <style>
 section{padding:30px 0}.d{background:#1f2940;color:#fbf4e2}.p{background:#fbf4e2}
 h2{font-size:32px;margin-bottom:6px}h2+p{margin:0 0 18px}
@@ -57,6 +59,38 @@ else{var m=Math.ceil(f/a),y=Math.floor(m/12),s=m%12,p=[];if(y)p.push(y+(y>1?' a�
 $('c5').innerHTML='Tu colchón: <b>'+e(o)+'</b><br>'+t}
 ['c1','c2','c3','c4'].forEach(function(i){$(i).addEventListener('input',r)});r()})();
 </script>
+<style>
+.s{background:#f4b52e}.b{display:flex;height:26px;margin:0 0 12px;border:3px solid #fbf4e2;border-radius:8px;overflow:hidden}.b i{display:block}
+.r{display:flex;justify-content:space-between;gap:12px;padding:5px 0}.r span::before{content:"";display:inline-block;width:14px;height:14px;margin-right:8px;border-radius:4px;background:var(--c)}
+.k output .r b{flex:none;font-size:21px;white-space:nowrap}.k output p{margin:10px 0 0;font-size:17px}
+</style>
+<section class="g s" id="sueldo"><div class="w"><h2>Guía: reparte tu sueldo el día que cobras</h2><p>Si esperas a ver qué sobra a fin de mes, ya sabes lo que sobra.</p>
+<ol>
+<li><b>Parte de lo que te llega al banco.</b> El neto, no el bruto. Si tienes pagas extra, déjalas fuera de la cuenta.</li>
+<li><b>Resta lo imprescindible.</b> Casa, luz, comida, transporte, seguros y cuotas. Mira dos o tres meses del banco, no te fíes de tu memoria.</li>
+<li><b>Aparta tu parte la primera, no la última.</b> El Banco de España propone tratar el ahorro como un gasto fijo y apunta a un 10 %. Si no llegas, empieza por menos.</li>
+<li><b>Lo que queda, por semanas.</b> Una cifra a la semana se controla mejor que una al mes.</li>
+<li><b>Prográmalo.</b> Una transferencia automática el día que cobras. Y repasa las cuentas a los dos o tres meses.</li>
+</ol>
+<div class="k"><h3>¿Cómo queda el tuyo?</h3>
+<label>Lo que cobras al mes, neto (€)<input id="s1" type="number" inputmode="decimal" min="0" value="1700"></label>
+<label>Gastos imprescindibles al mes (€)<input id="s2" type="number" inputmode="decimal" min="0" value="1000"></label>
+<label>Qué parte quieres apartar<select id="s3"><option value="5">5 %</option><option value="10" selected>10 %</option><option value="15">15 %</option><option value="20">20 %</option></select></label>
+<output id="s4" aria-live="polite"></output></div>
+<p class="f"><b>¿Y la regla del 50/30/20?</b> La mitad para lo imprescindible, un 30 % para lo que te apetece y un 20 % para ahorrar o invertir. Es un punto de partida, no un examen.</p>
+<p class="f"><b>Pero ojo:</b> si el alquiler se come medio sueldo, el problema no es tu café ni tu fuerza de voluntad. Y si pagas intereses altos, como los de una tarjeta, quizá te convenga quitarte antes esa deuda. Los números que escribas no salen de tu móvil. Fuentes: <a href="https://www.finanzasparatodos.es/gestionar-tus-finanzas-pon-en-practica-la-regla-50-30-20">Finanzas para Todos</a> y <a href="https://www.bde.es/f/webbe/INF/MenuHorizontal/AreasActuacion/conducta/ficheros/Sesion4Gestionfinanzaspersonales.pdf">Banco de España</a>, consultadas el 31 de diciembre de 2026.</p>
+</div></section>
+<script>
+(function(){var $=function(i){return document.getElementById(i)},v=function(i){var n=parseFloat($(i).value);return n>0?n:0},e=function(n){return Math.round(n).toLocaleString('es-ES',{useGrouping:'always'})+' €'};
+function fila(c,t,n){return '<div class="r" style="--c:'+c+'"><span>'+t+'</span><b>'+e(n)+'</b></div>'}
+function r(){var n=Math.round(v('s1')),f=Math.round(v('s2')),a=Math.round(n*$('s3').value/100),q=n-f-a,o=$('s4');
+if(!n){o.textContent='Escribe lo que cobras para ver el reparto.';return}
+if(f>=n){o.textContent=f>n?'Lo imprescindible pasa de tu sueldo en '+e(f-n)+' al mes. Antes de ahorrar toca mirar qué gasto fijo se puede renegociar.':'Lo imprescindible se lleva todo tu sueldo. Antes de ahorrar toca mirar qué gasto fijo se puede renegociar.';return}
+if(q<0){o.textContent='No cuadra: te faltan '+e(-q)+'. Después de lo imprescindible te quedan '+e(n-f)+' en total. Prueba con un porcentaje más bajo.';return}
+var w=function(x){return (x/n*100)+'%'};
+o.innerHTML='<div class="b" aria-hidden="true"><i style="width:'+w(a)+';background:#f4b52e"></i><i style="width:'+w(f)+';background:#d8412f"></i><i style="width:'+w(q)+';background:#8fb4e8"></i></div>'+fila('#f4b52e','Apartas al cobrar',a)+fila('#d8412f','Imprescindible',f)+fila('#8fb4e8','Para vivir el mes',q)+'<p>Son unos '+e(q*12/52)+' a la semana. En un año habrás apartado '+e(a*12)+'. Lo imprescindible se lleva el '+Math.round(f/n*100)+' % de tu sueldo.</p>'}
+['s1','s2','s3'].forEach(function(i){$(i).addEventListener('input',r)});r()})();
+</script>
 <section class="d"><div class="w"><h2>Antes de meter un euro</h2><p>Dos minutos que te pueden ahorrar un disgusto.</p>
 <ul class="l">
 <li><a href="https://www.cnmv.es"><h3>¿Está autorizada?</h3><p>Busca la empresa en la web de la CNMV antes de enviarle dinero. Si no aparece, mal asunto.</p></a></li>
@@ -76,4 +110,5 @@ $('c5').innerHTML='Tu colchón: <b>'+e(o)+'</b><br>'+t}
 </ul></div></section>
 <style>footer{background:#1f2940;color:#dfe5f0;padding:28px 0 40px;font-size:15px}footer p{margin:0 0 12px}</style>
 <footer><div class="w"><p><b>Aviso.</b> Esto es divulgación, no asesoramiento financiero. Toda inversión puede perder valor, y lo que pasó antes no garantiza lo que viene.</p><p>Cada enlace dice si El Cenizo cobra comisión. Hoy, ninguno. Los vídeos y el personaje se hacen con ayuda de inteligencia artificial.</p></div></footer>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body></html>
